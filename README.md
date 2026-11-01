@@ -3,7 +3,6 @@
 I am a passionate **Software Engineer** focused on building scalable web applications and solving complex problems through competitive programming. I love turning ideas into reality using code.
 
 ### 🚀 About Me
-- 🎓 Currently pursuing a degree in Computer Science and Engineering at the **Institute of Science and Technology**.
 - 💻 Specialized in **Go (Gin)** and **Python (Django)** for backend development.
 - 🎨 Crafting responsive and interactive UIs with **React**.
 - 🧠 Active in **Competitive Programming**, constantly sharpening my logical skills.
